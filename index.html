@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yug Thakkar | AI &amp; Full-Stack Engineer</title>
+    <meta
+      name="description"
+      content="Explore Yug Thakkar's profile, technical skills and featured projects in artificial intelligence, machine learning and full-stack development."
+    />
+    <meta
+      property="og:title"
+      content="Yug Thakkar | AI &amp; Full-Stack Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Explore Yug Thakkar's profile, technical skills and featured projects in artificial intelligence, machine learning and full-stack development."
+    />
+    <meta name="theme-color" content="#F2F5F1" />
+    <link rel="icon" href="/yt.svg" />
+    <link rel="preload" href="/yug.png" as="image" />
+    <script>
+      let dark = matchMedia("(prefers-color-scheme: dark)").matches;
+      try {
+        const choice = localStorage.getItem("theme");
+        if (choice) dark = choice === "dark";
+      } catch {}
+      document.documentElement.dataset.dark = String(dark);
+      document.querySelector("meta[name=theme-color]").content = dark
+        ? "#071E20"
+        : "#F2F5F1";
+    </script>
+    <style>
+      html {
+        background: #f2f5f1;
+      }
+      html[data-dark="true"] {
+        background: #071e20;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
